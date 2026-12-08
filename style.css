@@ -11,8 +11,8 @@
   --glow: #8fa6f0;
   --glow-soft: rgba(143, 166, 240, 0.16);
   --violet: #6b5bd6;
-  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Caladea", Cambria, Georgia, serif;
+  --body: "Source Serif 4", Georgia, serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
   color-scheme: dark;
 }
